@@ -1,0 +1,24 @@
+.box{
+    background-color: rgb(79, 79, 79);
+    width: 300px;
+    height: 250px;
+}
+.container{
+    width: 100%;
+    background-color: rgb(39, 39, 39);
+}
+.date{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 80px;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    background-color:rgb(39, 39, 39);
+}
+.dear{
+    background-color: rgb(39, 39, 39);
+    width: 120px;
+}
